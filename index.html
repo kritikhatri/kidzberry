@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidzberry Public School | Ayodhya Nagar, Bhopal</title>
+  <meta name="description" content="Kidzberry Public School in Ayodhya Nagar, Bhopal provides a nurturing environment where every child loves to learn. Explore our Primary, Middle, and High School programs.">
+  
+  <!-- Google Fonts: Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-green: #1a7a3c;
+      --primary-green-hover: #145e2e;
+      --primary-green-light: #eaf5ee;
+      --accent-yellow: #f5a623;
+      --accent-yellow-hover: #d98f1a;
+      --accent-yellow-light: #fff9eb;
+      --accent-blue: #3182ce;
+      --accent-blue-light: #edf4fe;
+      --bg-page: #f4f9f5;
+      --card-bg: #ffffff;
+      --footer-bg: #0e4b23;
+      --text-dark: #2c3e2c;
+      --text-muted: #5c705c;
+      --border-color: #e2ede5;
+      --google-blue: #1a73e8;
+      --google-blue-hover: #155cb0;
+      --google-bg-light: #f1f3f4;
+      --font-family: 'Nunito', sans-serif;
+      --shadow-sm: 0 4px 6px rgba(26, 122, 60, 0.02);
+      --shadow-md: 0 10px 20px rgba(26, 122, 60, 0.05);
+      --border-radius-lg: 16px;
+      --border-radius-md: 12px;
+      --border-radius-sm: 8px;
+    }
+
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-family);
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1.25;
+    }
+
+    p {
+      color: var(--text-muted);
+    }
+
+    /* Container Utilities */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-header h2 {
+      font-size: 2.25rem;
+      margin-bottom: 12px;
+      color: var(--primary-green);
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: all 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-green {
+      background-color: var(--primary-green);
+      color: white;
+      border: 2px solid var(--primary-green);
+    }
+
+    .btn-green:hover {
+      background-color: var(--primary-green-hover);
+      border-color: var(--primary-green-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-green {
+      background-color: var(--card-bg);
+      color: var(--primary-green);
+      border: 2px solid var(--primary-green);
+    }
+
+    .btn-outline-green:hover {
+      background-color: var(--primary-green-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-yellow {
+      background-color: var(--accent-yellow);
+      color: white;
+      border: 2px solid var(--accent-yellow);
+    }
+
+    .btn-yellow:hover {
+      background-color: var(--accent-yellow-hover);
+      border-color: var(--accent-yellow-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background-color: white;
+      color: var(--primary-green);
+      border: 2px solid white;
+    }
+
+    .btn-white:hover {
+      background-color: var(--bg-page);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .btn-outline-white:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* Sticky Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border-color);
+      z-index: 1000;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--primary-green);
+    }
+
+    .nav-brand span {
+      font-size: 1.8rem;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-green);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-cta .btn {
+      padding: 10px 22px;
+      font-size: 0.95rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--primary-green);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 80px 0 60px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: var(--primary-green);
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      margin-bottom: 32px;
+      max-width: 600px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .stat-pills {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+      color: var(--text-dark);
+    }
+
+    .stat-pill-icon {
+      font-size: 1.1rem;
+    }
+
+    /* Google-Style Info Card */
+    .google-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .google-card-header h3 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+
+    .google-card-rating {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .google-card-rating .rating-num {
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .google-card-rating .stars {
+      color: var(--accent-yellow);
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .google-card-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+    }
+
+    .google-card-actions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+    }
+
+    .google-action-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      color: var(--google-blue);
+      font-weight: 700;
+      transition: color 0.2s ease;
+    }
+
+    .google-action-btn:hover {
+      color: var(--google-blue-hover);
+    }
+
+    .google-action-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-color);
+      background-color: var(--google-bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--google-blue);
+      transition: all 0.2s ease;
+    }
+
+    .google-action-btn:hover .google-action-icon {
+      background-color: var(--google-blue);
+      color: white;
+      border-color: var(--google-blue);
+    }
+
+    .google-card-details {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .google-detail-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+
+    .google-detail-icon {
+      color: var(--text-muted);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .google-detail-text {
+      color: var(--text-dark);
+    }
+
+    .status-highlight {
+      color: var(--primary-green);
+      font-weight: 700;
+    }
+
+    /* Why Choose Us Section */
+    .why-us {
+      background-color: var(--bg-page);
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .why-us-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-us-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #cde2d3;
+    }
+
+    .why-us-icon-container {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background-color: var(--primary-green-light);
+      color: var(--primary-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .why-us-card:hover .why-us-icon-container {
+      background-color: var(--primary-green);
+      color: white;
+    }
+
+    .why-us-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    .why-us-card p {
+      font-size: 0.95rem;
+    }
+
+    /* Academic Programs Section */
+    .programs {
+      background-color: var(--card-bg);
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .program-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 40px 32px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .program-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .program-card.green-theme {
+      border-top: 8px solid var(--primary-green);
+    }
+    .program-card.green-theme .program-badge {
+      background-color: var(--primary-green-light);
+      color: var(--primary-green);
+    }
+    .program-card.green-theme .program-icon {
+      background-color: var(--primary-green-light);
+      color: var(--primary-green);
+    }
+
+    .program-card.yellow-theme {
+      border-top: 8px solid var(--accent-yellow);
+    }
+    .program-card.yellow-theme .program-badge {
+      background-color: var(--accent-yellow-light);
+      color: var(--accent-yellow-hover);
+    }
+    .program-card.yellow-theme .program-icon {
+      background-color: var(--accent-yellow-light);
+      color: var(--accent-yellow-hover);
+    }
+
+    .program-card.blue-theme {
+      border-top: 8px solid var(--accent-blue);
+    }
+    .program-card.blue-theme .program-badge {
+      background-color: var(--accent-blue-light);
+      color: var(--accent-blue);
+    }
+    .program-card.blue-theme .program-icon {
+      background-color: var(--accent-blue-light);
+      color: var(--accent-blue);
+    }
+
+    .program-badge {
+      align-self: flex-start;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 24px;
+    }
+
+    .program-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--border-radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .program-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 12px;
+    }
+
+    .program-card p {
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .program-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .program-features li {
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+    }
+
+    .program-features li svg {
+      flex-shrink: 0;
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+      background-color: var(--bg-page);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .testimonial-stars {
+      color: var(--accent-yellow);
+      display: flex;
+      gap: 2px;
+      margin-bottom: 16px;
+    }
+
+    .testimonial-quote {
+      font-style: italic;
+      color: var(--text-dark);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimonial-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--primary-green-light);
+      color: var(--primary-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+      border: 1px solid var(--border-color);
+    }
+
+    .testimonial-meta h4 {
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .testimonial-meta span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Contact CTA Strip */
+    .cta-strip {
+      background-color: var(--primary-green);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .cta-strip-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .cta-strip h2 {
+      color: white;
+      font-size: 2.25rem;
+      margin-bottom: 12px;
+    }
+
+    .cta-strip p {
+      color: #e2efe5;
+      font-size: 1.15rem;
+      margin-bottom: 28px;
+    }
+
+    .cta-strip-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    /* Info Grid Section */
+    .info-grid-section {
+      background-color: var(--bg-page);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .info-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .info-card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: var(--primary-green-light);
+      color: var(--primary-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 1.2rem;
+    }
+
+    .info-card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      color: var(--text-dark);
+    }
+
+    .info-card p, .info-card a {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      text-decoration: none;
+    }
+
+    .info-card a {
+      font-weight: 700;
+      color: var(--primary-green);
+      transition: color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: auto;
+      padding-top: 12px;
+    }
+
+    .info-card a:hover {
+      color: var(--primary-green-hover);
+    }
+
+    .info-card .info-text-block {
+      margin-bottom: 16px;
+    }
+
+    .info-card .info-days {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 4px;
+    }
+
+    .info-card .social-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .info-card .social-link-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .info-card .social-link-item:hover {
+      color: var(--primary-green);
+    }
+
+    .info-card .social-link-item svg {
+      color: var(--primary-green);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--footer-bg);
+      color: #e2efe5;
+      padding: 60px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+
+    .footer-about-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.45rem;
+      color: white;
+    }
+
+    .footer-brand span {
+      font-size: 1.8rem;
+    }
+
+    .footer-about-text {
+      color: #b1d4bb;
+      font-size: 0.95rem;
+      max-width: 360px;
+    }
+
+    .footer-links-col h4 {
+      color: white;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .footer-links-col h4::after {
+      content: '';
+      display: block;
+      width: 28px;
+      height: 2px;
+      background-color: var(--accent-yellow);
+      margin-top: 8px;
+    }
+
+    .footer-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-nav a {
+      color: #b1d4bb;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+      font-weight: 600;
+    }
+
+    .footer-nav a:hover {
+      color: white;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-social-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .footer-social-icon:hover {
+      background-color: var(--primary-green);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #b1d4bb;
+      font-weight: 600;
+    }
+
+    /* Responsive Queries */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        gap: 32px;
+      }
+      .why-us-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        padding: 60px 0;
+      }
+      .section-header {
+        margin-bottom: 36px;
+      }
+      .section-header h2 {
+        font-size: 1.85rem;
+      }
+      
+      /* Mobile Navbar & Menu */
+      .menu-toggle {
+        display: block;
+      }
+      
+      .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--card-bg);
+        border-bottom: 2px solid var(--primary-green);
+        padding: 24px;
+        gap: 20px;
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-menu.active {
+        display: flex;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+      }
+
+      .nav-links li {
+        width: 100%;
+        text-align: center;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 8px 0;
+      }
+
+      .nav-cta {
+        width: 100%;
+      }
+
+      .nav-cta .btn {
+        width: 100%;
+      }
+
+      /* Hero Section Stacked */
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr; /* keep or grid-template-columns: 1fr; depending on breakpoint */
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-content h1 {
+        font-size: 2.25rem;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-ctas {
+        justify-content: center;
+      }
+
+      .stat-pills {
+        justify-content: center;
+      }
+
+      /* Programs / Testimonials Grid Stacked */
+      .programs-grid, .testimonials-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-ctas {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+      }
+
+      .cta-strip-buttons {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .cta-strip-buttons .btn {
+        width: 100%;
+        max-width: 320px;
+      }
+
+      .why-us-grid, .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="#" class="nav-brand">
+          <span>🍓</span> Kidzberry Public School
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation menu" onclick="toggleMobileMenu()">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+            <li><a href="#programs" onclick="closeMobileMenu()">Programs</a></li>
+            <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="tel:07225060777" class="btn btn-green">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              072250 60777
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Side Content -->
+        <div class="hero-content">
+          <h1>Where Every Child Loves to Learn</h1>
+          <p class="hero-description">
+            Kidzberry Public School provides a warm, nurturing learning environment in Ayodhya Nagar, Bhopal. We guide children to explore their potential, build character, and achieve academic excellence through interactive and modern learning approaches.
+          </p>
+          <div class="hero-ctas">
+            <a href="tel:07225060777" class="btn btn-green">Call now</a>
+            <a href="http://www.kidzberry.in" target="_blank" rel="noopener" class="btn btn-outline-green">Visit website</a>
+          </div>
+          <div class="stat-pills">
+            <div class="stat-pill">
+              <span class="stat-pill-icon">⭐</span>
+              <span>4.8 rating</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-pill-icon">👪</span>
+              <span>53+ families</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-pill-icon">🎓</span>
+              <span>K–12 education</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Google Card -->
+        <div class="google-card">
+          <div class="google-card-header">
+            <h3>Kidzberry Public School</h3>
+            <div class="google-card-rating">
+              <span class="rating-num">4.8</span>
+              <div class="stars">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="opacity: 0.8;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <span>(53 Google reviews)</span>
+            </div>
+            <div class="google-card-sub">High school in Bhopal, Madhya Pradesh</div>
+          </div>
+
+          <div class="google-card-actions">
+            <a href="http://www.kidzberry.in" target="_blank" rel="noopener" class="google-action-btn">
+              <div class="google-action-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              Website
+            </a>
+            <a href="https://maps.google.com/?q=Kidzberry+Public+School+Ayodhya+Nagar+Bhopal" target="_blank" rel="noopener" class="google-action-btn">
+              <div class="google-action-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+              </div>
+              Directions
+            </a>
+            <a href="tel:07225060777" class="google-action-btn">
+              <div class="google-action-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              Call
+            </a>
+          </div>
+
+          <div class="google-card-details">
+            <div class="google-detail-item">
+              <div class="google-detail-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="google-detail-text">9, K-Sector, Ayodhya Nagar, Bhopal, MP 462041</div>
+            </div>
+            <div class="google-detail-item">
+              <div class="google-detail-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="google-detail-text">
+                Hours: <span class="status-highlight">Open</span> · Closes 2:30 PM
+              </div>
+            </div>
+            <div class="google-detail-item">
+              <div class="google-detail-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="google-detail-text">072250 60777</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section why-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Designed for happy and holistic growth</h2>
+        <p>We provide a supportive foundation that helps students grow into confident, capable, and compassionate young adults.</p>
+      </div>
+
+      <div class="why-us-grid">
+        <!-- Card 1 -->
+        <div class="why-us-card">
+          <div class="why-us-icon-container">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+          </div>
+          <h3>Qualified educators</h3>
+          <p>Our educators are passionate mentors trained in child development who focus on interactive and supportive teaching.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="why-us-card">
+          <div class="why-us-icon-container">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3>Safe campus</h3>
+          <p>We maintain high safety standards with active campus monitoring, clean facilities, and a supportive, positive peer environment.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="why-us-card">
+          <div class="why-us-icon-container">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3>Modern facilities</h3>
+          <p>Bright, well-ventilated learning environments, hands-on learning kits, and interactive tools spark curiosity daily.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="why-us-card">
+          <div class="why-us-icon-container">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="7" r="4"></circle>
+              <path d="M12 11v8M8 15h8M4 10l5 3M20 10l-5 3"></path>
+            </svg>
+          </div>
+          <h3>Holistic growth</h3>
+          <p>We nurture students by blending academic subjects with creative arts, physical activities, and value-based education.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Programs Section -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <h2>Academic programs tailored to every stage</h2>
+        <p>Our curriculum is structured to support children as they grow, building both core academic knowledge and vital real-world skills.</p>
+      </div>
+
+      <div class="programs-grid">
+        <!-- Primary Program -->
+        <div class="program-card green-theme">
+          <div class="program-badge">Grades I–V</div>
+          <div class="program-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <line x1="9" y1="9" x2="9.01" y2="9"></line>
+              <line x1="15" y1="9" x2="15.01" y2="9"></line>
+            </svg>
+          </div>
+          <h3>Primary school</h3>
+          <p>Focuses on building strong fundamentals in literacy, mathematics, science, and social communication. Our classroom environment encourages inquiry, curiosity, and confidence.</p>
+          <ul class="program-features">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--primary-green)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Activity-based learning
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--primary-green)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Basic arithmetic & reading
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--primary-green)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Creative arts & play
+            </li>
+          </ul>
+        </div>
+
+        <!-- Middle Program -->
+        <div class="program-card yellow-theme">
+          <div class="program-badge">Grades VI–VIII</div>
+          <div class="program-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+          <h3>Middle school</h3>
+          <p>Encourages analytical skills, self-reliance, and collaborative learning. Students dive deeper into scientific concepts, social studies, mathematics, and regional languages.</p>
+          <ul class="program-features">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-yellow-hover)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Critical thinking modules
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-yellow-hover)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Introduction to computer science
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-yellow-hover)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Structured physical sports
+            </li>
+          </ul>
+        </div>
+
+        <!-- High School Program -->
+        <div class="program-card blue-theme">
+          <div class="program-badge">Grades IX–XII</div>
+          <div class="program-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+            </svg>
+          </div>
+          <h3>High school</h3>
+          <p>Prepares students for senior secondary milestones, board examinations, and university paths. We offer supportive guidance, advanced laboratories, and commerce & science curriculum blocks.</p>
+          <ul class="program-features">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Board exam prep courses
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Career & stream guidance
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Advanced science & computer labs
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>What parents say about us</h2>
+        <p>Read honest feedback from local families whose children attend Kidzberry Public School.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Review 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "Kidzberry has been a second home for my child. The teachers are incredibly warm and the school environment is so positive. My daughter looks forward to going to school every single day!"
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RS</div>
+            <div class="testimonial-meta">
+              <h4>Rashmi S.</h4>
+              <span>Parent of grade 2 student</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "We are extremely happy with the balance of academics and activities. The campus is secure, and the individual attention each student receives has helped my son build immense confidence."
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-meta">
+              <h4>Amit K.</h4>
+              <span>Parent of grade 7 student</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="opacity: 0.8;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "The high school program is excellent. The faculty not only focus on board exams but also guide students on career choices and real-world skills. Highly recommend this school in Bhopal."
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PS</div>
+            <div class="testimonial-meta">
+              <h4>Priya Sharma</h4>
+              <span>Parent of grade 11 student</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA Strip -->
+  <section class="cta-strip">
+    <div class="container">
+      <div class="cta-strip-content">
+        <h2>Ready to enrol your child?</h2>
+        <p>Reach out today to discuss admissions, schedule a campus visit, or learn more about our student curriculum.</p>
+        <div class="cta-strip-buttons">
+          <a href="tel:07225060777" class="btn btn-white">Call 072250 60777</a>
+          <a href="http://www.kidzberry.in" target="_blank" rel="noopener" class="btn btn-outline-white">Visit website</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info Grid Section -->
+  <section class="section info-grid-section" id="contact">
+    <div class="container">
+      <div class="info-grid">
+        <!-- Card 1: Address -->
+        <div class="info-card">
+          <div class="info-card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <h4>Our address</h4>
+          <div class="info-text-block">
+            <p>9, K-Sector, Ayodhya Nagar,</p>
+            <p>Bhopal, MP 462041</p>
+          </div>
+          <a href="https://maps.google.com/?q=Kidzberry+Public+School+Ayodhya+Nagar+Bhopal" target="_blank" rel="noopener">
+            Get directions
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 2: Phone -->
+        <div class="info-card">
+          <div class="info-card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <h4>Phone</h4>
+          <div class="info-text-block">
+            <p>072250 60777</p>
+            <p>Call for admission inquiries.</p>
+          </div>
+          <a href="tel:07225060777">
+            Call now
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 3: Hours -->
+        <div class="info-card">
+          <div class="info-card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h4>School hours</h4>
+          <div class="info-text-block">
+            <p>Open · Closes 2:30 PM</p>
+            <p class="info-days">Monday to Saturday:</p>
+            <p>8:00 AM – 2:30 PM</p>
+          </div>
+        </div>
+
+        <!-- Card 4: Online -->
+        <div class="info-card">
+          <div class="info-card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <h4>Online</h4>
+          <ul class="social-list">
+            <li>
+              <a href="http://www.kidzberry.in" target="_blank" rel="noopener" class="social-link-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                Website
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/kidzberrypreschool" target="_blank" rel="noopener" class="social-link-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/kidzberrypreschool" target="_blank" rel="noopener" class="social-link-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@kidzberrypreschool" target="_blank" rel="noopener" class="social-link-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.54 15.56V8.44L15.81 12l-6.27 3.56z"></path>
+                </svg>
+                YouTube
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-about-col">
+          <a href="#" class="footer-brand">
+            <span>🍓</span> Kidzberry Public School
+          </a>
+          <p class="footer-about-text">
+            Nurturing young minds in Bhopal with active subjects, modern laboratories, and a values-guided curriculum.
+          </p>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-links-col">
+          <h4>Quick links</h4>
+          <ul class="footer-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-links-col">
+          <h4>Follow us</h4>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/kidzberrypreschool" target="_blank" rel="noopener" class="footer-social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/kidzberrypreschool" target="_blank" rel="noopener" class="footer-social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@kidzberrypreschool" target="_blank" rel="noopener" class="footer-social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.54 15.56V8.44L15.81 12l-6.27 3.56z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kidzberry Public School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactivity Scripts -->
+  <script>
+    function toggleMobileMenu() {
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.toggle('active');
+    }
+
+    function closeMobileMenu() {
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>
